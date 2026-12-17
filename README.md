@@ -63,7 +63,7 @@ LuaSnip with friendly-snippets, Copilot as an additional source.
 [snacks.nvim](https://github.com/folke/snacks.nvim), neo-tree and oil as file
 browsers, flash for in-buffer jumps, tmux-navigator for window/pane switching.
 
-**Git** — gitsigns in the sign column, stage and reset hunks in the buffer.
+**Git** — gitsigns in the sign column, stage and reset hunks in the buffer; diffview to review changes, a branch or a file's history.
 
 **Debugging & tests** — nvim-dap with dap-ui, virtual text and dap-go, neotest
 as test runner.

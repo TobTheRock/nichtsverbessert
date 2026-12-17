@@ -2,6 +2,7 @@
   programs.nixvim = {
     plugins = {
       gitsigns.enable = true;
+      diffview.enable = true;
       snacks.settings = { lazygit.enable = true; };
       git-worktree = {
         enable = true;
@@ -38,6 +39,26 @@
         key = "<leader>gW";
         action = "<cmd>lua require('telescope').extensions.git_worktree.create_git_worktree()<cr>";
         options.desc = "Create worktree";
+      }
+      {
+        key = "<leader>gv";
+        action = "<cmd>DiffviewOpen<cr>";
+        options.desc = "Review uncommitted changes";
+      }
+      {
+        key = "<leader>gV";
+        action = "<cmd>DiffviewOpen origin/HEAD...HEAD<cr>";
+        options.desc = "Review branch (since it left the default branch)";
+      }
+      {
+        key = "<leader>gh";
+        action = "<cmd>DiffviewFileHistory %<cr>";
+        options.desc = "File history";
+      }
+      {
+        key = "<leader>gq";
+        action = "<cmd>DiffviewClose<cr>";
+        options.desc = "Close review";
       }
     ];
   };

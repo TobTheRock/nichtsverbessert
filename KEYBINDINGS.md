@@ -86,6 +86,21 @@ Press `<leader>` and wait to see all groups via which-key, or `<leader>?` to fuz
 | `<leader>sp` | Search in current file (Spectre) |
 | `<leader>S` | Toggle Spectre |
 
+## Git (`<leader>g`)
+
+| Key | Action |
+|---|---|
+| `<leader>gl` | LazyGit |
+| `<leader>gd` | Diff file (gitsigns) |
+| `<leader>gp` | Preview hunk |
+| `<leader>gr` | Reset hunk |
+| `<leader>gw` | Switch worktree |
+| `<leader>gW` | Create worktree |
+| `<leader>gv` | Review uncommitted changes (diffview) |
+| `<leader>gV` | Review the branch since it left the default branch (diffview, `origin/HEAD...HEAD`) |
+| `<leader>gh` | History of the current file (diffview) |
+| `<leader>gq` | Close the review |
+
 ## Code (`<leader>c`)
 
 | Key | Action |
